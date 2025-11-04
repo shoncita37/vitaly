@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#FDFDFD"
+    tools:context=".LoginAbueloActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Hola, bienvenido!"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="16dp"/> <ImageView
+    android:id="@+id/ivAbueloLogin"
+    android:layout_width="150dp"
+    android:layout_height="150dp"
+    android:src="@drawable/abue" android:contentDescription="Imagen de Abuelo"
+    android:scaleType="centerCrop"
+    android:layout_marginBottom="48dp" /> <EditText
+    android:id="@+id/etRutLoginAbuelo"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Tu RUT"
+    android:inputType="text"
+    android:padding="14dp"
+    android:layout_marginBottom="24dp"
+    android:background="@drawable/edit_text_background"
+    android:textColor="#374151"
+    android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnIngresarAbuelo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ingresar"
+        android:backgroundTint="#2196F3"
+        android:textColor="@color/white"
+        android:padding="16dp"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

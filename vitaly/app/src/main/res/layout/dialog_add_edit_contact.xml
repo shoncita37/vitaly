@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etContactName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre (Obligatorio)"
+        android:inputType="textPersonName"
+        android:autofillHints="personName"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etContactAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Dirección"
+        android:inputType="textPostalAddress"
+        android:autofillHints="postalAddress"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etContactPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Teléfono (Obligatorio)"
+        android:inputType="phone"
+        android:autofillHints="phone"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etContactRelationship"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Parentesco (Ej: Hijo/a, Vecino/a)"
+        android:inputType="textCapWords"
+        android:autofillHints="relationship"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>

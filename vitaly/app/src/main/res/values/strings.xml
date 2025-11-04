@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">vitaly</string>
+    <string name="temp_icon_description">Ícono de temperatura</string>
+    <string name="co_icon_description">Ícono de CO2</string>
+    <string name="ruidos_icon_description">Ícono de ruidos</string>
+    <string name="caida_icon_description">Ícono de caídas</string>
+
+    <string name="grandparent_image">Nombre o descripción que deseas usar</string>
+    <string name="description">Imagen del abuelo</string>
+
+    <string name="delete_grandparent">Eliminar Abuelo</string>
+
+    <!-- Array de tipos de usuario -->
+    <string-array name="tipo_usuario_array">
+        <item>Médico</item>
+        <item>Familiar</item>
+        <item>Familiar sin Médico</item>
+    </string-array>
+
+    <!-- Array de semanas -->
+    <string-array name="semanas_array">
+        <item>Semana 1</item>
+        <item>Semana 2</item>
+        <item>Semana 3</item>
+        <item>Semana 4</item>
+    </string-array>
+
+
+
+</resources>

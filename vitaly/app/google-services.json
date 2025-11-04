@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "429928507275",
+    "project_id": "vitaly-18ff3",
+    "storage_bucket": "vitaly-18ff3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429928507275:android:dd87385bdbd77f5e81f18e",
+        "android_client_info": {
+          "package_name": "com.example.vitaly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhHjf6sH-Jn6JGH0bl1lzRwOLV_a4HkVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

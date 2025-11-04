@@ -1,0 +1,5 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:layout_gravity="center"> <!-- Utiliza una de las opciones aceptadas -->
+        <!-- Tu configuración aquí -->
+    </item>
+</layer-list>

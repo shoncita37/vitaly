@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/backgroundColor">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monitor de Abuelo"
+            android:textSize="28sp"
+            android:textColor="@color/textColorPrimary"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnAgregarAbuelo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Agregar Abuelo"
+                android:backgroundTint="#A5D6A7"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:layout_marginEnd="8dp"
+                android:elevation="4dp" />
+
+            <Button
+                android:id="@+id/btnEditarAbuelo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Editar Abuelo"
+                android:backgroundTint="#FFAB91"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:elevation="4dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona un Abuelo:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/textColorPrimary"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerAbuelos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@drawable/rounded_spinner_background"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="4dp">
+
+            <ImageView
+                android:id="@+id/ivFotoAbuelo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="12dp"
+                android:src="@drawable/abuelo1"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circle_background" />
+
+            <TextView
+                android:id="@+id/tvNombreAbuelo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre del Abuelo"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="@color/textColorPrimary"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvEdadAbuelo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edad: --"
+                android:textSize="18sp"
+                android:textColor="@color/textColorSecondary"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvEnfermedadesAbuelo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enfermedades: --"
+                android:textSize="16sp"
+                android:textColor="@color/textColorSecondary"
+                android:layout_gravity="center_horizontal"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sensores en Tiempo Real:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/textColorPrimary"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                style="@style/SensorCardStyle"
+                android:layout_height="100dp"
+                android:backgroundTint="#FFF3E0">
+                <ImageView android:id="@+id/imgTemperatura" android:src="@drawable/temp" style="@style/SensorIconStyle" android:tint="@null"/>
+                <TextView android:id="@+id/tvSensorTemperatura" android:text="Temp: --" style="@style/SensorValueStyle"/>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/SensorCardStyle"
+                android:layout_height="100dp"
+                android:backgroundTint="#E8F5E9">
+                <ImageView android:id="@+id/imgOxigeno" android:src="@drawable/co" style="@style/SensorIconStyle" android:tint="@null"/>
+                <TextView android:id="@+id/tvSensorOxigeno" android:text="O₂: --" style="@style/SensorValueStyle"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                style="@style/SensorCardStyle"
+                android:layout_height="100dp"
+                android:backgroundTint="#F3E5F5">
+                <ImageView android:id="@+id/imgRuido" android:src="@drawable/ruidos" style="@style/SensorIconStyle" android:tint="@null"/>
+                <TextView android:id="@+id/tvSensorRuido" android:text="Ruido: --" style="@style/SensorValueStyle"/>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/SensorCardStyle"
+                android:layout_height="100dp"
+                android:backgroundTint="#FFEBEE">
+                <ImageView android:id="@+id/imgImpacto" android:src="@drawable/caida" style="@style/SensorIconStyle" android:tint="@null"/>
+                <TextView android:id="@+id/tvSensorCaidas" android:text="Caídas: --" style="@style/SensorValueStyle"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnVerSignosVitales"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ver Signos Vitales"
+                android:backgroundTint="#8BC34A"
+                android:textColor="@color/white"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp"
+                android:elevation="4dp"/>
+
+            <Button
+                android:id="@+id/btnVerHistorial"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ver Historial"
+                android:backgroundTint="#FFCA28"
+                android:textColor="@color/black"
+                android:padding="12dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:elevation="4dp"/>
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#EF4444"
+            android:paddingVertical="16dp"
+            android:text="Cerrar Sesión"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:elevation="4dp"/>
+    </LinearLayout>
+</ScrollView>

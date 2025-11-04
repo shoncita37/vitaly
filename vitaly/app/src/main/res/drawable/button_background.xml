@@ -1,0 +1,9 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#A5D6A7" /> <!-- Verde suave -->
+    <corners android:radius="16dp" />
+    <shadow
+        android:shadowColor="#FFC107"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="4" />
+</shape>

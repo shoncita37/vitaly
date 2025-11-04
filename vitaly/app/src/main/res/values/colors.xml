@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="backgroundColor">#F3F4F6</color>
+    <color name="textColorPrimary">#333333</color> <color name="textColorSecondary">#777777</color> <color name="dividerColor">#BDBDBD</color>
+    <color name="cardBackground">#FFFFFF</color> <color name="buttonBackground">#6200EE</color>
+    <color name="buttonTextColor">#FFFFFF</color>
+
+    <color name="red_alert">#FF4444</color>
+    <color name="yellow">#FFFF00</color>
+    <color name="green">#00FF00</color>
+    <color name="red">#FF0000</color>
+    <color name="errorColor">#FF7043</color>
+    <color name="highlightColor">#FFCA28</color>
+    <color name="light_green">#E8F5E9</color>
+    <color name="soft_orange">#FFCC80</color>
+
+    <color name="gradientStart">#FF5722</color>
+    <color name="gradientEnd">#FFC107</color>
+
+    <color name="purple_500">#6200EE</color>
+    <color name="holo_blue_light">#33B5E5</color>
+    <color name="primaryColor">#00BCD4</color>
+    <color name="primaryDarkColor">#00796B</color>
+    <color name="accentColor_alt">#4CAF50</color>
+    <color name="secondaryColor">#FF9800</color> <color name="red500">#F44336</color>
+    <color name="orange500">#FF9800</color> <color name="blue500">#2196F3</color>
+
+    <color name="blue_normal">#33B5E5</color> </resources>
